@@ -1,0 +1,79 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &4949628760636942343
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 417665013882448606, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 1460fbb7e77134696830cf011bd90aae, type: 2}
+    - target: {fileID: 2740979582576164342, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2740979582576164342, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2740979582576164342, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2740979582576164342, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2740979582576164342, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2740979582576164342, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2740979582576164342, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2740979582576164342, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2740979582576164342, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2740979582576164342, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2889123431307108960, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 975e825d98b0f45f48e1e29be1e46e6b, type: 2}
+    - target: {fileID: 4338752556948791654, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 9f7ff314c47be49a0aedf55a2b77c1bd, type: 2}
+    - target: {fileID: 6913298749964051026, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 9f7ff314c47be49a0aedf55a2b77c1bd, type: 2}
+    - target: {fileID: 8292097472618421578, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: m_Name
+      value: Orange Charizard
+      objectReference: {fileID: 0}
+    - target: {fileID: 8676720850799838385, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 09f28a34a3ca74214a17fb1bea4d3d29, type: 2}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9b437f93fc37c4ed98f382fa3e9eb448, type: 3}
